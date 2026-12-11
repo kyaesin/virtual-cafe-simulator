@@ -13,7 +13,7 @@ int main(void)
     const int screenWidth = 1540;
     const int screenHeight = 1016;
 
-    InitWindow(screenWidth, screenHeight, "Welcome to Study ");
+    InitWindow(screenWidth, screenHeight, "Welcome to Study cafe sim");
 
     InitAudioDevice();      // Initialize audio device
 
