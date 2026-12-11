@@ -10,10 +10,10 @@ int main(void)
 {
     // Initialization
     //--------------------------------------------------------------------------------------
-    const int screenWidth = 800;
-    const int screenHeight = 450;
+    const int screenWidth = 1000;
+    const int screenHeight = 720;
 
-    InitWindow(screenWidth, screenHeight, "raylib [textures] example - sprite button");
+    InitWindow(screenWidth, screenHeight, "Welcome to Study ");
 
     InitAudioDevice();      // Initialize audio device
 
