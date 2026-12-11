@@ -10,8 +10,8 @@ int main(void)
 {
     // Initialization
     //--------------------------------------------------------------------------------------
-    const int screenWidth = 1000;
-    const int screenHeight = 720;
+    const int screenWidth = 1540;
+    const int screenHeight = 1016;
 
     InitWindow(screenWidth, screenHeight, "Welcome to Study ");
 
