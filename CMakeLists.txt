@@ -23,3 +23,11 @@ add_executable(main
     main.cpp
 )
 target_link_libraries(main PRIVATE raylib)
+
+# ==========================================================
+#  Welcome page
+# ==========================================================
+add_executable(welcomepg
+    welcomepg.cpp
+)
+target_link_libraries(welcomepg PRIVATE raylib)
