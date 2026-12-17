@@ -10,15 +10,15 @@ int main(void)
 {
     // Initialization
     //--------------------------------------------------------------------------------------
-    const int screenWidth = 1540;
-    const int screenHeight = 1016;
+    const int screenWidth = 1466;
+    const int screenHeight = 760;
 
     InitWindow(screenWidth, screenHeight, "Welcome to Study cafe sim");
 
     InitAudioDevice();      // Initialize audio device
 
     Sound fxButton = LoadSound("buttonfx.wav"); // Load button sound
-    Texture2D texButton = LoadTexture("button.png"); // Load button texture
+    Texture2D texButton = LoadTexture("button trail1.png"); // Load button texture
 
     // Define frame rectangle for drawing
     float frameHeight = (float)texButton.height/NUM_FRAMES;
@@ -34,7 +34,7 @@ int main(void)
 
     SetTargetFPS(60);
     //--------------------------------------------------------------------------------------
-
+    Texture2D background = LoadTexture("welcomepgcat.png");
     // Main game loop
     while (!WindowShouldClose())    // Detect window close button or ESC key
     {
@@ -70,6 +70,10 @@ int main(void)
 
             ClearBackground(RAYWHITE);
 
+            Rectangle source = { 0, 0, (float)background.width, (float)background.height };
+            Rectangle dest   = { 0, 0, 1466, 760};
+
+            DrawTexturePro(background, source, dest, {0, 0}, 0.0f, WHITE);
             DrawTextureRec(texButton, sourceRec, (Vector2){ btnBounds.x, btnBounds.y }, WHITE); // Draw button frame
 
         EndDrawing();
